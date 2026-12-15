@@ -1,0 +1,432 @@
+Info: constraining clock net 'clk_100mhz' to 100.00 MHz
+Info: constraining clock net 'clk' to 25.00 MHz
+Info: constrained 'clk_100mhz' to bel 'X16/Y0/io1'
+Info: constrained 'spi_sck' to bel 'X33/Y4/io0'
+Info: constrained 'spi_cs_n' to bel 'X33/Y10/io1'
+Info: constrained 'spi_mosi' to bel 'X33/Y15/io1'
+Info: constrained 'spi_miso' to bel 'X33/Y14/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:     5080 LCs used as LUT4 only
+Info:      720 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      655 LCs used as DFF only
+Info: Packing carries..
+Info:      332 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:      241 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk (fanout 1425)
+Info: promoting spi.cs_sync_SB_LUT4_I1_I2_SB_LUT4_I3_O [reset] (fanout 168)
+Info: promoting spi.cs_sync_SB_LUT4_I2_O[0] [reset] (fanout 35)
+Info: promoting engine.state_SB_LUT4_I1_O[6] [cen] (fanout 256)
+Info: promoting engine.lane[3].maximum_SB_DFFE_Q_E[3] [cen] (fanout 32)
+Info: promoting engine.lane[6].maximum_SB_DFFE_Q_E [cen] (fanout 32)
+Info: promoting engine.lane[1].maximum_SB_DFFE_Q_E [cen] (fanout 32)
+Info: promoting clk_100mhz$SB_IO_IN (fanout 2)
+Info: Constraining chains...
+Info:       24 LCs used to legalise carry chains.
+Info: Checksum: 0x46422754
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:  6572/ 7680    85%
+Info: 	        ICESTORM_RAM:    26/   32    81%
+Info: 	               SB_IO:     5/  256     1%
+Info: 	               SB_GB:     8/    8   100%
+Info: 	        ICESTORM_PLL:     0/    2     0%
+Info: 	         SB_WARMBOOT:     0/    1     0%
+
+Info: Placed 5 cells based on constraints.
+Info: Creating initial analytic placement for 5942 cells, random placement wirelen = 209028.
+Info:     at initial placer iter 0, wirelen = 2128
+Info:     at initial placer iter 1, wirelen = 2136
+Info:     at initial placer iter 2, wirelen = 2768
+Info:     at initial placer iter 3, wirelen = 2639
+Info: Running main analytical placer, max placement attempts per cell = 5463165.
+Info:     at iteration #1, type ALL: wirelen solved = 2894, spread = 64606, legal = 67323; time = 0.14s
+Info:     at iteration #2, type ALL: wirelen solved = 1926, spread = 48564, legal = 54484; time = 0.13s
+Info:     at iteration #3, type ALL: wirelen solved = 2958, spread = 44521, legal = 48846; time = 0.14s
+Info:     at iteration #4, type ALL: wirelen solved = 5455, spread = 38124, legal = 40947; time = 0.14s
+Info:     at iteration #5, type ALL: wirelen solved = 7412, spread = 35250, legal = 40885; time = 0.15s
+Info:     at iteration #6, type ALL: wirelen solved = 8094, spread = 35807, legal = 38663; time = 0.16s
+Info:     at iteration #7, type ALL: wirelen solved = 9496, spread = 35055, legal = 38674; time = 0.12s
+Info:     at iteration #8, type ALL: wirelen solved = 10515, spread = 33271, legal = 36469; time = 0.12s
+Info:     at iteration #9, type ALL: wirelen solved = 11720, spread = 33052, legal = 36049; time = 0.12s
+Info:     at iteration #10, type ALL: wirelen solved = 12164, spread = 31461, legal = 35840; time = 0.13s
+Info:     at iteration #11, type ALL: wirelen solved = 12706, spread = 30273, legal = 33536; time = 0.12s
+Info:     at iteration #12, type ALL: wirelen solved = 12955, spread = 29429, legal = 33030; time = 0.15s
+Info:     at iteration #13, type ALL: wirelen solved = 13864, spread = 28640, legal = 33036; time = 0.11s
+Info:     at iteration #14, type ALL: wirelen solved = 13995, spread = 28645, legal = 31684; time = 0.39s
+Info:     at iteration #15, type ALL: wirelen solved = 14557, spread = 28422, legal = 31350; time = 0.13s
+Info:     at iteration #16, type ALL: wirelen solved = 15018, spread = 28644, legal = 32649; time = 0.12s
+Info:     at iteration #17, type ALL: wirelen solved = 16136, spread = 28270, legal = 31850; time = 0.12s
+Info:     at iteration #18, type ALL: wirelen solved = 16164, spread = 27724, legal = 30355; time = 1.08s
+Info:     at iteration #19, type ALL: wirelen solved = 15757, spread = 27437, legal = 30100; time = 0.13s
+Info:     at iteration #20, type ALL: wirelen solved = 16376, spread = 27227, legal = 31544; time = 0.16s
+Info:     at iteration #21, type ALL: wirelen solved = 16688, spread = 26784, legal = 32081; time = 0.13s
+Info:     at iteration #22, type ALL: wirelen solved = 16692, spread = 26770, legal = 32098; time = 0.14s
+Info:     at iteration #23, type ALL: wirelen solved = 16923, spread = 27102, legal = 30222; time = 0.61s
+Info:     at iteration #24, type ALL: wirelen solved = 17357, spread = 26960, legal = 32987; time = 0.18s
+Info: HeAP Placer Time: 6.53s
+Info:   of which solving equations: 2.39s
+Info:   of which spreading cells: 0.44s
+Info:   of which strict legalisation: 2.39s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 1801, wirelen = 30100
+Info:   at iteration #5: temp = 0.000000, timing cost = 2445, wirelen = 25087
+Info:   at iteration #10: temp = 0.000000, timing cost = 2262, wirelen = 23972
+Info:   at iteration #15: temp = 0.000000, timing cost = 2177, wirelen = 23285
+Info:   at iteration #20: temp = 0.000000, timing cost = 2050, wirelen = 22714
+Info:   at iteration #25: temp = 0.000000, timing cost = 1979, wirelen = 22576
+Info:   at iteration #30: temp = 0.000000, timing cost = 1967, wirelen = 22518
+Info:   at iteration #34: temp = 0.000000, timing cost = 1960, wirelen = 22489 
+Info: SA placement time 10.64s
+
+Info: Max frequency for clock 'clk_100mhz$SB_IO_IN_$glb_clk': 655.31 MHz (PASS at 100.00 MHz)
+Info: Max frequency for clock                 'clk_$glb_clk': 51.68 MHz (PASS at 25.00 MHz)
+
+Info: Max delay <async>              -> <async>             : 2.25 ns
+Info: Max delay <async>              -> posedge clk_$glb_clk: 2.36 ns
+Info: Max delay posedge clk_$glb_clk -> <async>             : 3.11 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 20 endpoint(s)
+Info:          + represents [1,20) endpoint(s)
+Info: [  8474,   9989) |+
+Info: [  9989,  11504) | 
+Info: [ 11504,  13019) | 
+Info: [ 13019,  14534) | 
+Info: [ 14534,  16049) | 
+Info: [ 16049,  17564) | 
+Info: [ 17564,  19079) | 
+Info: [ 19079,  20594) | 
+Info: [ 20594,  22109) |***+
+Info: [ 22109,  23624) |********+
+Info: [ 23624,  25139) |*************+
+Info: [ 25139,  26654) |******+
+Info: [ 26654,  28169) |**********+
+Info: [ 28169,  29684) |*********************+
+Info: [ 29684,  31199) |*******************+
+Info: [ 31199,  32714) |*****************+
+Info: [ 32714,  34229) |*****************************+
+Info: [ 34229,  35744) |***********+
+Info: [ 35744,  37259) |*************************+
+Info: [ 37259,  38774) |************************************************************ 
+Info: Checksum: 0x8232cb8e
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 21648 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       13        986 |   13   986 |     20668|       0.90       0.90|
+Info:       2000 |       66       1933 |   53   947 |     19873|       0.42       1.32|
+Info:       3000 |      133       2866 |   67   933 |     19000|       0.42       1.75|
+Info:       4000 |      232       3767 |   99   901 |     18264|       0.36       2.11|
+Info:       5000 |      336       4663 |  104   896 |     17447|       0.26       2.37|
+Info:       6000 |      428       5571 |   92   908 |     16624|       0.41       2.78|
+Info:       7000 |      591       6408 |  163   837 |     15910|       0.29       3.07|
+Info:       8000 |      767       7232 |  176   824 |     15194|       0.34       3.40|
+Info:       9000 |      961       7960 |  194   728 |     14543|       0.34       3.75|
+Info:      10000 |     1190       8662 |  229   702 |     13850|       0.19       3.94|
+Info:      11000 |     1408       9419 |  218   757 |     13158|       0.15       4.09|
+Info:      12000 |     1625      10202 |  217   783 |     12500|       0.16       4.25|
+Info:      13000 |     1776      11027 |  151   825 |     11714|       0.13       4.38|
+Info:      14000 |     1989      11787 |  213   760 |     11016|       0.12       4.50|
+Info:      15000 |     2280      12495 |  291   708 |     10405|       0.16       4.66|
+Info:      16000 |     2447      13328 |  167   833 |      9669|       0.14       4.80|
+Info:      17000 |     2609      14166 |  162   838 |      8892|       0.12       4.92|
+Info:      18000 |     2782      14993 |  173   827 |      8134|       0.14       5.06|
+Info:      19000 |     3020      15755 |  238   762 |      7469|       0.13       5.19|
+Info:      20000 |     3259      16516 |  239   761 |      6797|       0.15       5.34|
+Info:      21000 |     3481      17264 |  222   748 |      6113|       0.26       5.60|
+Info:      22000 |     3688      17895 |  207   631 |      5420|       0.22       5.82|
+Info:      23000 |     3959      18596 |  271   701 |      4778|       0.25       6.07|
+Info:      24000 |     4312      19242 |  353   646 |      4315|       0.29       6.36|
+Info:      25000 |     4742      19811 |  430   569 |      3903|       0.30       6.66|
+Info:      26000 |     5086      20465 |  344   654 |      3373|       0.31       6.97|
+Info:      27000 |     5499      21005 |  413   540 |      2957|       0.43       7.40|
+Info:      28000 |     5807      21685 |  308   680 |      2441|       0.43       7.83|
+Info:      29000 |     6219      22255 |  412   570 |      2109|       0.46       8.29|
+Info:      30000 |     6607      22862 |  388   607 |      1796|       0.47       8.76|
+Info:      31000 |     6965      23486 |  358   624 |      1320|       0.36       9.12|
+Info:      32000 |     7276      24163 |  311   677 |       778|       0.28       9.41|
+Info:      33000 |     7537      24902 |  261   739 |       224|       0.59       9.99|
+Info:      33346 |     7621      25165 |   84   263 |         0|       0.25      10.24|
+Info: Routing complete.
+Info: Router1 time 10.24s
+Info: Checksum: 0xa8d022e2
+
+Info: Critical path report for clock 'clk_100mhz$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source clock_divider_SB_LUT4_I3_LC.O
+Info:  0.6  1.1    Net clk (7,32) -> (7,32)
+Info:                Sink clock_divider_SB_LUT4_I3_LC.I2
+Info:                Defined in:
+Info:                  rtl/spi_slave.v:3.16-3.19
+Info:  0.4  1.5  Setup clock_divider_SB_LUT4_I3_LC.I2
+Info: 0.9 ns logic, 0.6 ns routing
+
+Info: Critical path report for clock 'clk_$glb_clk' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source decode.preserve_SB_DFFESR_Q_DFFLC.O
+Info:  0.6  1.1    Net preserve (20,3) -> (20,4)
+Info:                Sink decode.preserve_SB_LUT4_I0_LC.I0
+Info:                Defined in:
+Info:                  rtl/top.v:26.10-26.18
+Info:  0.4  1.6  Source decode.preserve_SB_LUT4_I0_LC.O
+Info:  2.4  4.0    Net decode.preserve_SB_LUT4_I0_O[1] (20,4) -> (18,17)
+Info:                Sink engine.lane[3].sums.0.0_RDATA_3_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  4.3  Source engine.lane[3].sums.0.0_RDATA_3_SB_LUT4_O_LC.O
+Info:  2.3  6.7    Net engine.lane[0].sums.0.0_RDATA_10_SB_LUT4_I1_O[2] (18,17) -> (24,6)
+Info:                Sink engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  7.1  Source engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:  0.6  7.6    Net engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_O_I3[2] (24,6) -> (24,5)
+Info:                Sink engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_O_LC.I3
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.3  8.0  Source engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_I2_SB_LUT4_O_LC.O
+Info:  1.3  9.2    Net engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_I2[2] (24,5) -> (26,3)
+Info:                Sink engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  9.6  Source engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_O_LC.O
+Info:  0.6 10.2    Net engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O[3] (26,3) -> (26,2)
+Info:                Sink engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_LC.I3
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.3 10.5  Source engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_LC.O
+Info:  0.6 11.1    Net engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_O[0] (26,2) -> (26,2)
+Info:                Sink engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_LC.I1
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4 11.5  Source engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_LC.O
+Info:  0.6 12.1    Net engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_I2_O[2] (26,2) -> (27,2)
+Info:                Sink engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I1_O_SB_LUT4_O_2_I3_SB_LUT4_I3_O_SB_LUT4_O_1_LC.I2
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4 12.5  Source engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I1_O_SB_LUT4_O_2_I3_SB_LUT4_I3_O_SB_LUT4_O_1_LC.O
+Info:  0.6 13.0    Net engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I1_O_SB_LUT4_O_2_I3_SB_LUT4_I3_O[1] (27,2) -> (28,3)
+Info:                Sink engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I1_O_SB_LUT4_O_2_LC.I2
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4 13.4  Source engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I1_O_SB_LUT4_O_2_LC.O
+Info:  0.6 14.0    Net engine.lane[5].sums.0.0_RDATA_6_SB_LUT4_I1_O_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_O_I1_SB_LUT4_I1_O_SB_LUT4_O_I2_SB_LUT4_I2_O_SB_LUT4_I2_1_O_SB_LUT4_I1_O[3] (28,3) -> (28,2)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_22_D_SB_LUT4_O_I1_SB_LUT4_O_LC.I3
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.3 14.3  Source engine.lane[5].acc_SB_DFFE_Q_22_D_SB_LUT4_O_I1_SB_LUT4_O_LC.O
+Info:  1.3 15.6    Net engine.lane[5].acc_SB_DFFE_Q_22_D_SB_LUT4_O_I1[1] (28,2) -> (28,5)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_22_D_SB_LUT4_O_LC.I1
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.3 15.9  Source engine.lane[5].acc_SB_DFFE_Q_22_D_SB_LUT4_O_LC.COUT
+Info:  0.0 15.9    Net engine.lane[5].acc_SB_DFFE_Q_21_D_SB_LUT4_O_I1[3] (28,5) -> (28,5)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_21_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 16.0  Source engine.lane[5].acc_SB_DFFE_Q_21_D_SB_LUT4_O_LC.COUT
+Info:  0.0 16.0    Net engine.lane[5].acc_SB_DFFE_Q_20_D_SB_LUT4_O_I1[3] (28,5) -> (28,5)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_20_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 16.1  Source engine.lane[5].acc_SB_DFFE_Q_20_D_SB_LUT4_O_LC.COUT
+Info:  0.0 16.1    Net engine.lane[5].acc_SB_DFFE_Q_19_D_SB_LUT4_O_I1[3] (28,5) -> (28,5)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_19_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 16.2  Source engine.lane[5].acc_SB_DFFE_Q_19_D_SB_LUT4_O_LC.COUT
+Info:  0.2 16.4    Net engine.lane[5].acc_SB_DFFE_Q_18_D_SB_LUT4_O_I1[3] (28,5) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_18_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 16.6  Source engine.lane[5].acc_SB_DFFE_Q_18_D_SB_LUT4_O_LC.COUT
+Info:  0.0 16.6    Net engine.lane[5].acc_SB_DFFE_Q_17_D_SB_LUT4_O_I1[3] (28,6) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_17_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 16.7  Source engine.lane[5].acc_SB_DFFE_Q_17_D_SB_LUT4_O_LC.COUT
+Info:  0.0 16.7    Net engine.lane[5].acc_SB_DFFE_Q_16_D_SB_LUT4_O_I1[3] (28,6) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_16_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 16.8  Source engine.lane[5].acc_SB_DFFE_Q_16_D_SB_LUT4_O_LC.COUT
+Info:  0.0 16.8    Net engine.lane[5].acc_SB_DFFE_Q_15_D_SB_LUT4_O_I1[3] (28,6) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_15_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 16.9  Source engine.lane[5].acc_SB_DFFE_Q_15_D_SB_LUT4_O_LC.COUT
+Info:  0.0 16.9    Net engine.lane[5].acc_SB_DFFE_Q_14_D_SB_LUT4_O_I1[3] (28,6) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_14_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 17.1  Source engine.lane[5].acc_SB_DFFE_Q_14_D_SB_LUT4_O_LC.COUT
+Info:  0.0 17.1    Net engine.lane[5].acc_SB_DFFE_Q_13_D_SB_LUT4_O_I1[3] (28,6) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_13_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 17.2  Source engine.lane[5].acc_SB_DFFE_Q_13_D_SB_LUT4_O_LC.COUT
+Info:  0.0 17.2    Net engine.lane[5].acc_SB_DFFE_Q_12_D_SB_LUT4_O_I1[3] (28,6) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_12_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 17.3  Source engine.lane[5].acc_SB_DFFE_Q_12_D_SB_LUT4_O_LC.COUT
+Info:  0.0 17.3    Net engine.lane[5].acc_SB_DFFE_Q_11_D_SB_LUT4_O_I1[3] (28,6) -> (28,6)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_11_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 17.4  Source engine.lane[5].acc_SB_DFFE_Q_11_D_SB_LUT4_O_LC.COUT
+Info:  0.2 17.6    Net engine.lane[5].acc_SB_DFFE_Q_10_D_SB_LUT4_O_I1[3] (28,6) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_10_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 17.8  Source engine.lane[5].acc_SB_DFFE_Q_10_D_SB_LUT4_O_LC.COUT
+Info:  0.0 17.8    Net engine.lane[5].acc_SB_DFFE_Q_9_D_SB_LUT4_O_I1[3] (28,7) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_9_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 17.9  Source engine.lane[5].acc_SB_DFFE_Q_9_D_SB_LUT4_O_LC.COUT
+Info:  0.0 17.9    Net engine.lane[5].acc_SB_DFFE_Q_8_D_SB_LUT4_O_I1[3] (28,7) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_8_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 18.0  Source engine.lane[5].acc_SB_DFFE_Q_8_D_SB_LUT4_O_LC.COUT
+Info:  0.0 18.0    Net engine.lane[5].acc_SB_DFFE_Q_7_D_SB_LUT4_O_I1[3] (28,7) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_7_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 18.1  Source engine.lane[5].acc_SB_DFFE_Q_7_D_SB_LUT4_O_LC.COUT
+Info:  0.0 18.1    Net engine.lane[5].acc_SB_DFFE_Q_6_D_SB_LUT4_O_I1[3] (28,7) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_6_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 18.3  Source engine.lane[5].acc_SB_DFFE_Q_6_D_SB_LUT4_O_LC.COUT
+Info:  0.0 18.3    Net engine.lane[5].acc_SB_DFFE_Q_5_D_SB_LUT4_O_I1[3] (28,7) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_5_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 18.4  Source engine.lane[5].acc_SB_DFFE_Q_5_D_SB_LUT4_O_LC.COUT
+Info:  0.0 18.4    Net engine.lane[5].acc_SB_DFFE_Q_4_D_SB_LUT4_O_I1[3] (28,7) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_4_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 18.5  Source engine.lane[5].acc_SB_DFFE_Q_4_D_SB_LUT4_O_LC.COUT
+Info:  0.0 18.5    Net engine.lane[5].acc_SB_DFFE_Q_3_D_SB_LUT4_O_I1[3] (28,7) -> (28,7)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_3_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 18.6  Source engine.lane[5].acc_SB_DFFE_Q_3_D_SB_LUT4_O_LC.COUT
+Info:  0.2 18.8    Net engine.lane[5].acc_SB_DFFE_Q_2_D_SB_LUT4_O_I1[3] (28,7) -> (28,8)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_2_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 19.0  Source engine.lane[5].acc_SB_DFFE_Q_2_D_SB_LUT4_O_LC.COUT
+Info:  0.0 19.0    Net engine.lane[5].acc_SB_DFFE_Q_1_D_SB_LUT4_O_I1[3] (28,8) -> (28,8)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_1_D_SB_LUT4_O_LC.CIN
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.1 19.1  Source engine.lane[5].acc_SB_DFFE_Q_1_D_SB_LUT4_O_LC.COUT
+Info:  0.3 19.4    Net engine.lane[5].acc_SB_DFFE_Q_D_SB_LUT4_O_I1[3] (28,8) -> (28,8)
+Info:                Sink engine.lane[5].acc_SB_DFFE_Q_D_SB_LUT4_O_LC.I3
+Info:                Defined in:
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/arith_map.v:62.5-70.4
+Info:                  /workspace/scratch/33053e240ee6/deps/usr/bin/../share/yosys/ice40/abc9_model.v:4.9-4.11
+Info:  0.3 19.7  Setup engine.lane[5].acc_SB_DFFE_Q_D_SB_LUT4_O_LC.I3
+Info: 7.5 ns logic, 12.2 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info: curr total
+Info:  0.0  0.0  Source spi_cs_n$sb_io.D_IN_0
+Info:  1.3  1.3    Net spi_cs_n$SB_IO_IN (33,10) -> (32,14)
+Info:                Sink spi_cs_n_SB_LUT4_I3_LC.I3
+Info:                Defined in:
+Info:                  rtl/top.v:2.37-2.45
+Info:  0.3  1.6  Source spi_cs_n_SB_LUT4_I3_LC.O
+Info:  0.6  2.2    Net spi_miso_$_TBUF__Y_E (32,14) -> (33,14)
+Info:                Sink spi_miso$sb_io.OUTPUT_ENABLE
+Info: 0.3 ns logic, 1.9 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk_$glb_clk':
+Info: curr total
+Info:  0.0  0.0  Source spi_mosi$sb_io.D_IN_0
+Info:  2.3  2.3    Net spi_mosi$SB_IO_IN (33,15) -> (32,3)
+Info:                Sink spi.mosi_sync_SB_DFFSR_Q_1_DFFLC.I0
+Info:                Defined in:
+Info:                  rtl/top.v:2.47-2.55
+Info:  0.5  2.8  Setup spi.mosi_sync_SB_DFFSR_Q_1_DFFLC.I0
+Info: 0.5 ns logic, 2.3 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk_$glb_clk' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source spi.miso_bit_SB_DFFESR_Q_D_SB_LUT4_O_LC.O
+Info:  2.8  3.3    Net spi.miso_bit (17,7) -> (33,14)
+Info:                Sink spi_miso$sb_io.D_OUT_0
+Info:                Defined in:
+Info:                  rtl/spi_slave.v:15.9-15.17
+Info: 0.5 ns logic, 2.8 ns routing
+
+Info: Max frequency for clock 'clk_100mhz$SB_IO_IN_$glb_clk': 655.31 MHz (PASS at 100.00 MHz)
+Info: Max frequency for clock                 'clk_$glb_clk': 50.78 MHz (PASS at 25.00 MHz)
+
+Info: Max delay <async>              -> <async>             : 2.18 ns
+Info: Max delay <async>              -> posedge clk_$glb_clk: 2.80 ns
+Info: Max delay posedge clk_$glb_clk -> <async>             : 3.35 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 20 endpoint(s)
+Info:          + represents [1,20) endpoint(s)
+Info: [  8474,   9989) |+
+Info: [  9989,  11504) | 
+Info: [ 11504,  13019) | 
+Info: [ 13019,  14534) | 
+Info: [ 14534,  16049) | 
+Info: [ 16049,  17564) | 
+Info: [ 17564,  19079) | 
+Info: [ 19079,  20594) |+
+Info: [ 20594,  22109) |*****+
+Info: [ 22109,  23624) |**********+
+Info: [ 23624,  25139) |************+
+Info: [ 25139,  26654) |*****+
+Info: [ 26654,  28169) |*******+
+Info: [ 28169,  29684) |***********************+
+Info: [ 29684,  31199) |**********+
+Info: [ 31199,  32714) |**************+
+Info: [ 32714,  34229) |*********************************+
+Info: [ 34229,  35744) |********+
+Info: [ 35744,  37259) |***************************************+
+Info: [ 37259,  38774) |************************************************************ 
+
+Info: Program finished normally.
