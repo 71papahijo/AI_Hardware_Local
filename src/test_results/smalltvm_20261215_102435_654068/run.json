@@ -1,0 +1,35 @@
+{
+  "requested_hz": 3750000,
+  "train": 7,
+  "test": 9,
+  "seed": 19,
+  "workloads": [
+    "scalar_mul",
+    "tile_add",
+    "tile_mul",
+    "gemm",
+    "repeat_2",
+    "repeat_4",
+    "repeat_8",
+    "repeat_16",
+    "repeat_32",
+    "repeat_64",
+    "repeat_128",
+    "short_long",
+    "long_short",
+    "shared_weights"
+  ],
+  "profile": {
+    "hz": 3750000,
+    "raw_read": 614.34,
+    "load_a": 189.11,
+    "load_b": 241.16,
+    "read_q": 194.55,
+    "local_copy": 39.24,
+    "host_two_fpga": 1241.24,
+    "host_two_cpu": 121.66,
+    "activation": 92.45,
+    "margin": 0.1
+  },
+  "replay": null
+}

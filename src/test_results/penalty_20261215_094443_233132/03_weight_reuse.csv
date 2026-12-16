@@ -1,0 +1,3 @@
+case,requested_hz,runs,frames,wire_bytes,median_us,p95_us,paired_reload_minus_resident_us
+reload_B,3750000,30,5.0,401.0,1170.849,1200.21005,241.15500000000003
+resident_B,3750000,30,4.0,334.0,928.0095,955.5749999999999,241.15500000000003

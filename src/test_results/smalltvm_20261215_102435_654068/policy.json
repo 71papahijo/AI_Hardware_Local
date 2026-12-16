@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "requested_hz": 3750000,
+  "margin": 0.1,
+  "counts": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "train_seed": 19,
+  "choices": {
+    "scalar_mul": "CPU",
+    "tile_add": "CPU",
+    "tile_mul": "CPU",
+    "gemm": "CPU",
+    "repeat_2": "CPU",
+    "repeat_4": "CPU",
+    "repeat_8": "CPU",
+    "repeat_16": "CPU",
+    "repeat_32": "FPGA",
+    "repeat_64": "FPGA",
+    "repeat_128": "FPGA",
+    "short_long": "CPU/FPGA",
+    "long_short": "FPGA/CPU",
+    "shared_weights": "fpga_fused_repeat"
+  }
+}

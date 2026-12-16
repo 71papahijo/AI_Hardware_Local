@@ -1,0 +1,4 @@
+PASS half-period 500 ns, repeat 1/2/10 raw and INT8
+PASS half-period 250 ns, repeat 1/2/10 raw and INT8
+PASS half-period 167 ns, repeat 1/2/10 raw and INT8
+PASS half-period 143 ns, repeat 1/2/10 raw and INT8

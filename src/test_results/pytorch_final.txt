@@ -1,0 +1,18 @@
+Model exported by PyTorch 2.6.0+cpu; repeats (2, 64)
+
+Policy CPU
+  Stage 1: 2 GEMMs on CPU, use_input
+  Stage 2: 64 GEMMs on CPU, quantize
+
+Policy FPGA
+  Stage 1: 2 GEMMs on FPGA, upload_A, load B
+  Stage 2: 64 GEMMs on FPGA, copy_C_to_A, load B
+
+Policy auto
+  Stage 1: 2 GEMMs on CPU, use_input
+  Stage 2: 64 GEMMs on FPGA, quantize_upload_A, load B
+
+Inference medians (configuration and host output included)
+CPU     5272.1 us  64/64 match PyTorch on all 5 timed runs
+FPGA    2147.1 us  64/64 match PyTorch on all 5 timed runs
+auto    1992.3 us  64/64 match PyTorch on all 5 timed runs

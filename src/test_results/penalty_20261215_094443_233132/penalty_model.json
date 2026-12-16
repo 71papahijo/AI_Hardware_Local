@@ -1,0 +1,34 @@
+{
+  "requested_hz": 3750000,
+  "samples_per_case": 30,
+  "switch_margin": 0.1,
+  "transfer_model": "us_per_wire_byte * wire_bytes + us_per_frame * frames",
+  "direction_fit": {
+    "CPU_to_FPGA": {
+      "us_per_wire_byte": 2.1895878384299734,
+      "us_per_frame": 42.40816992251938,
+      "calibration_rmse_us": 4.462312502993351
+    },
+    "FPGA_to_CPU": {
+      "us_per_wire_byte": 2.2114215154342625,
+      "us_per_frame": 41.58236024749465,
+      "calibration_rmse_us": 3.5194345818746418
+    }
+  },
+  "raw_read_estimate_us": 614.3405327449686,
+  "int8_reload_estimate_us": 189.11055509732762,
+  "spi_round_trip_estimate_us": 803.4510878422963,
+  "cpu_activation_plus_spi_estimate_us": 895.9040878422962,
+  "detour_measured_minus_estimate_us": 89.73391215770368,
+  "resident_B_avoided_reload_measured_us": 241.15500000000003,
+  "paired_detour_minus_local_us": 946.6475,
+  "measured_median_us": {
+    "host_cpu": 121.66499999999999,
+    "host_fpga": 1241.237,
+    "cpu_activation_only": 92.453,
+    "fpga_local": 39.24,
+    "cpu_detour": 985.6379999999999
+  },
+  "host_start_host_end_choice": "CPU",
+  "fpga_C_to_fpga_A_choice": "FPGA local"
+}

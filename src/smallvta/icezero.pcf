@@ -1,0 +1,8 @@
+# Trenz IceZero TE0876-02, Raspberry Pi SPI0 CE0.
+set_frequency clk_100mhz 100
+set_frequency clk 25
+set_io clk_100mhz 49
+set_io spi_sck 79
+set_io spi_cs_n 85
+set_io spi_mosi 90
+set_io spi_miso 87

@@ -1,0 +1,14 @@
+PASS cnn 220 frames 21556 bytes
+PASS single 5 frames 401 bytes
+PASS 16_single_reuse 64 frames 2272 bytes
+PASS 16_batch_reuse 11 frames 2090 bytes
+PASS repeat_1 7 frames 409 bytes
+PASS repeat_2 8 frames 413 bytes
+PASS repeat_5 9 frames 417 bytes
+PASS repeat_10 12 frames 429 bytes
+PASS repeat_15 15 frames 441 bytes
+PASS repeat_25 7 frames 409 bytes
+PASS repeat_100 7 frames 409 bytes
+PASS repeat_257 7 frames 409 bytes
+PASS repeat_1000 7 frames 409 bytes
+PASS repeat_10000 7 frames 409 bytes

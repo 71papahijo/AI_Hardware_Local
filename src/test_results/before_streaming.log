@@ -1,0 +1,14 @@
+python3 tests/check.py
+PASS signed GEMM, rectangular tails, INT32 preserve
+PASS bad dimensions, zero repeat, recovery, manual copy
+PASS repeat 1, cycles 80
+PASS repeat 2, cycles 226
+PASS repeat 5, cycles 664
+PASS repeat 100, cycles 14534
+PASS repeat 257, cycles 37456
+PASS batch K=1, 16 results
+PASS batch K=2, 8 results
+PASS batch K=5, 3 results
+PASS batch K=16, 1 results
+PASS signed negative pooling
+PASS CNN both pooled layers and logits [[99, -328, -166, -365, 201, -62, -269, -129, -123, 174]] frames 604 wire bytes 22694
